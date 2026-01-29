@@ -1,0 +1,4 @@
+github.com/sg4i/gopcre2 v0.1.0 h1:wvx9UqB1zC4S/WSmJOM8ZG4eO/omUOdzZTTtEorpp4M=
+github.com/sg4i/gopcre2 v0.1.0/go.mod h1:OlFPt6Eo8BeilJbo4l7cRGyunYJKoZBqO1pnbB/wL4E=
+golang.org/x/net v0.48.0 h1:zyQRTTrjc33Lhh0fBgT/H3oZq9WuvRR5gPC70xpDiQU=
+golang.org/x/net v0.48.0/go.mod h1:+ndRgGjkh8FGtu1w1FGbEC31if4VrNVMuKTgcAAnQRY=
